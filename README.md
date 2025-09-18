@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hey, I’m 0xnaej  
 
-<!--
-**0xnaej/0xnaej** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> gcc 0xnaej.c -o 0xnaej  
 
-Here are some ideas to get you started:
+I’m Jean Carlos — but online, I go by **0xnaej**.  
+A program in constant compilation: learning, debugging, and optimizing every day.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 What I’m learning  
+- Full Stack Web Development (HTML, CSS, JavaScript, React, Node.js)  
+- Building projects to sharpen my skills  
+- Preparing to turn code into a way of life  
+
+### 🚀 Philosophy  
+- Errors are just another step in debugging life  
+- Progress > Perfection  
+- I am the result of compiling my own code  
